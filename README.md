@@ -228,11 +228,3 @@ java -jar target/ecommerce-0.0.1-SNAPSHOT.jar
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
-
-## 📞 Support
-
-For questions or issues, please open an issue on GitHub.
-
----
-
-**Built with ❤️ using Spring Boot**
