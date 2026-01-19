@@ -1,14 +1,18 @@
 package com.example.ecommerce.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
-@Document(collection = "orders")
+import jakarta.persistence.ElementCollection;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+@Entity
+@Table(name = "orders")
 public class Order {
     @Id
     private String id;
@@ -16,6 +20,7 @@ public class Order {
     @NotNull(message = "User ID is required")
     private String userId;
 
+    @ElementCollection
     private List<OrderItem> items;
 
     @NotNull(message = "Total amount is required")

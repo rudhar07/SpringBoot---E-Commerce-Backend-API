@@ -1,9 +1,12 @@
 package com.example.ecommerce.model;
 
-import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Positive;
 import java.math.BigDecimal;
 
+import jakarta.persistence.Embeddable;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
+
+@Embeddable
 public class OrderItem {
     @NotNull(message = "Product ID is required")
     private String productId;
